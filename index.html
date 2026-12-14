@@ -4,7 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Santeramo Salvatore</title>
-  <meta name="description" content="Portfolio di Santeramo Salvatore"><link rel="stylesheet" href="portfolio-v3.css"></head>
+  <meta name="description" content="Portfolio di Santeramo Salvatore"><link rel="stylesheet" href="portfolio-v3.css">
+  <style>
+    #progetti .project-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+    #progetti article {display:flex;flex-direction:column;min-width:0}
+    #progetti svg {width:100%;border-radius:12px;background:radial-gradient(ellipse at center,color-mix(in srgb,currentColor 22%,transparent),transparent 80%),#101c33}
+    #progetti .tech {margin-top:auto;color:var(--ink-project);font-size:.92em;font-weight:600}
+    #progetti small {color:var(--muted)}
+  </style>
+</head>
 <body>
 
 
@@ -112,42 +120,90 @@
 <section id="progetti" class="section">
   <h2>Archivio Progetti</h2>
   <div class="project-grid">
-    <article class="project-card">
-      <div class="project-placeholder" aria-hidden="true">DAE / FLUTTER</div>
+    <article class="project-card" style="--ink-project:#56e5bb">
+      <svg viewBox="0 0 300 120" aria-hidden="true" fill="none" stroke="currentColor" style="color:var(--ink-project)">
+        <g transform="translate(150 60)">
+          <circle r="45" opacity=".35"/>
+          <circle r="53" stroke-dasharray="2 7" opacity=".6"/>
+          <path d="M-150 0h97M53 0h97M-150-14h62l12 12M150 14H88L76 2" opacity=".4"/>
+          <path d="M0 29S-22 8-22-6a22 22 0 1 1 44 0C22 8 0 29 0 29Z M-15-6h8l5-10 5 19 5-9h7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
       <h3>DAE GO Puglia</h3>
-      <p><strong>App per trovare i defibrillatori (DAE) in Puglia</strong></p>
-      <p>La mappa mostra dove si trovano i defibrillatori e si può consultare anche senza account. Con la geolocalizzazione attiva, l’app individua il DAE più vicino e permette di avviare la navigazione per raggiungerlo.</p>
-      <p>Flutter · Dart · Supabase</p>
-      <p>Codice sorgente privato.</p>
+      <p>L’app mostra i defibrillatori in Puglia su una mappa consultabile senza account. Con la posizione attiva puoi trovare il DAE più vicino e avviare la navigazione.</p>
+      <p class="tech">Flutter · Dart · Supabase</p>
+      <small>Codice sorgente privato.</small>
     </article>
-    <article class="project-card">
-      <div class="project-placeholder" aria-hidden="true">MiAI / AI</div>
+    <article class="project-card" style="--ink-project:#bdabff">
+      <svg viewBox="0 0 300 120" aria-hidden="true" fill="none" stroke="currentColor" style="color:var(--ink-project)">
+        <g transform="translate(150 60)">
+          <circle r="45" opacity=".35"/>
+          <circle r="53" stroke-dasharray="2 7" opacity=".6"/>
+          <path d="M-150 0h97M53 0h97M-150-14h62l12 12M150 14H88L76 2" opacity=".4"/>
+          <path d="M-25-18h50v32H-6l-12 10V14h-7Z M-14-2h1m12 0h1m12 0h1 M0-18v-8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
       <h3>MiAI</h3>
-      <p><strong>Assistente conversazionale in italiano per Windows</strong></p>
-      <p>Software desktop sviluppato in Python con interfaccia grafica PySide6 e integrazione con Ollama per eseguire il modello di intelligenza artificiale sul computer locale. Disponibile anche in modalità terminale.</p>
-      <p>Versione desktop documentata: 0.2.0</p>
-      <p>Python · PySide6 · Ollama · Qwen2.5</p>
-      <p>Progetto personale di Santeramo Salvatore. Codice sorgente privato.</p>
+      <p>Assistente in italiano per Windows. Il modello gira sul computer grazie a Ollama. Puoi usarlo da terminale o tramite l’interfaccia grafica PySide6 (v0.2.0).</p>
+      <p class="tech">Python · PySide6 · Ollama · Qwen2.5</p>
+      <small>Codice sorgente privato.</small>
     </article>
-    <div class="project-card">
-      <div class="project-placeholder">01 / CODE</div>
-      <h3>Progetto 1</h3>
-      <p>Descrizione breve del progetto. Tecnologie: HTML, CSS, JS</p>
-    </div>
-
-    <div class="project-card">
-      <div class="project-placeholder">05 / CODE</div>
-      <h3>Progetto 5</h3>
-      <p>progetti con Visual Basic.</p>
-
-    </div>
-    <div class="project-card">
-      <div class="project-placeholder">06 / CODE</div>
-      <h3>Progetto 6</h3>
-      <p> Piccoli progetti Python</p>
-    </div>
-</div>
-
+    <article class="project-card" style="--ink-project:#ffd085">
+      <svg viewBox="0 0 300 120" aria-hidden="true" fill="none" stroke="currentColor" style="color:var(--ink-project)">
+        <g transform="translate(150 60)">
+          <circle r="45" opacity=".35"/>
+          <circle r="53" stroke-dasharray="2 7" opacity=".6"/>
+          <path d="M-150 0h97M53 0h97M-150-14h62l12 12M150 14H88L76 2" opacity=".4"/>
+          <path d="M-27-10 0-25 27-10Z M-18-4v19M-6-4v19M6-4v19M18-4v19M-23 16h46M-27 23h54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+      <h3>Simulatore conto corrente</h3>
+      <p>Un programma da terminale per simulare depositi e prelievi, controllare il saldo e consultare la cronologia delle operazioni salvata in formato JSON.</p>
+      <p class="tech">Python · Classi e oggetti · JSON</p>
+      <small>Codice sorgente privato.</small>
+    </article>
+    <article class="project-card" style="--ink-project:#ffa6ad">
+      <svg viewBox="0 0 300 120" aria-hidden="true" fill="none" stroke="currentColor" style="color:var(--ink-project)">
+        <g transform="translate(150 60)">
+          <circle r="45" opacity=".35"/>
+          <circle r="53" stroke-dasharray="2 7" opacity=".6"/>
+          <path d="M-150 0h97M53 0h97M-150-14h62l12 12M150 14H88L76 2" opacity=".4"/>
+          <path d="M-26 23V-9h6v6h6v-6h4v-15h6v7h8v-7h6v15h4v6h6v-6h6v32H7V12a7 7 0 0 0-14 0v11Z M0-8v5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+      <h3>Il Regno di Eldoria</h3>
+      <p>Un’avventura testuale alla ricerca della Spada di Luce. Le tue scelte determinano il percorso tra la foresta, il ponte magico e le catacombe.</p>
+      <p class="tech">Python · Narrativa interattiva</p>
+      <small>Codice sorgente privato.</small>
+    </article>
+    <article class="project-card" style="--ink-project:#72d6ff">
+      <svg viewBox="0 0 300 120" aria-hidden="true" fill="none" stroke="currentColor" style="color:var(--ink-project)">
+        <g transform="translate(150 60)">
+          <circle r="45" opacity=".35"/>
+          <circle r="53" stroke-dasharray="2 7" opacity=".6"/>
+          <path d="M-150 0h97M53 0h97M-150-14h62l12 12M150 14H88L76 2" opacity=".4"/>
+          <path d="M-28-21h56v42h-56Z M-28-10h56M-21-16h1m6 0h1M-10-3l-8 8 8 8M10-3l8 8-8 8M3-4l-6 18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+      <h3>Portfolio personale</h3>
+      <p>Il sito che stai visitando raccoglie i miei progetti, le immagini e gli attestati. Dal menu puoi anche attivare la musica e il video di sfondo.</p>
+      <p class="tech">HTML · CSS · JavaScript</p>
+      <a href="https://github.com/lascossa/portfoglio-santeramo">Vedi il codice su GitHub</a>
+    </article>
+    <article class="project-card" style="--ink-project:#89edff">
+      <svg viewBox="0 0 300 120" aria-hidden="true" fill="none" stroke="currentColor" style="color:var(--ink-project)">
+        <g transform="translate(150 60)">
+          <circle r="45" opacity=".35"/>
+          <circle r="53" stroke-dasharray="2 7" opacity=".6"/>
+          <path d="M-150 0h97M53 0h97M-150-14h62l12 12M150 14H88L76 2" opacity=".4"/>
+          <path d="M-27-22h54v44h-54Z M-27-11h54M-17-1l7 14 7-14M6 13V-1h8a3.5 3.5 0 0 1 0 7H6h9a3.5 3.5 0 0 1 0 7Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+      <h3>Progetti Visual Basic</h3>
+      <p>Una raccolta dei miei esercizi di programmazione in Visual Basic.</p>
+      <p class="tech">Visual Basic</p>
+    </article>
+  </div>
 </section>
 
   <!-- SEZIONE CONTATTI E STUDI -->
